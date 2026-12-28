@@ -124,7 +124,8 @@ export const certificates: CertificateItem[] = [
     documentUrl:
       "https://drive.google.com/file/d/1z4elFyC2iwFSq1UUSXuuNT9iJnNdJuW4/view?usp=sharing",
     documentType: "pdf",
-    verifyUrl: "https://aws.amazon.com/verification",
+    verifyUrl:
+      "https://cp.certmetrics.com/amazon/en/public/verify/credential/61226118a8664baaa6ea19b9505e49c3",
   },
   {
     id: "azure-networking-services",
