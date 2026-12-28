@@ -33,8 +33,7 @@ export const projects: ProjectItem[] = [
     imageUrl: "/images/projects/blood-bank.png",
     imageAlt: "LifeBlood Blood Bank Management System landing page with donor and hospital request actions",
     // Note: Original repository URL in portflio- (Blood_Bank_fronted-part_D) returned 404; add public repo URL here when available.
-    liveUrl:
-      "https://blood-bank-fronted-part-oks9b53s0-ravikushwaha1s-projects.vercel.app/",
+    liveUrl: "https://blood-bank-fronted-part-d.vercel.app/",
   },
   {
     id: "stock-watchlist-system",
